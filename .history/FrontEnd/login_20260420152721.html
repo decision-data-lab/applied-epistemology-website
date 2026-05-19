@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+
+<body>
+
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>Epistemic Lab</h2>
+        <a href="index.html">Home</a>
+        <a href="iq.html">IQ Test</a>
+        <a href="personality.html">Personality</a>
+        <a href="life-inventory.html">Life Inventory</a>
+        <a href="puzzles.html">Puzzles</a>
+        <a href="login.html">Login</a>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <div class="topbar">
+            Login
+        </div>
+
+        <div class="content">
+
+            <h2>Login</h2>
+
+            <input id="username" placeholder="Enter your name" />
+
+            <br><br>
+
+            <button onclick="login()">Login</button>
+            <button onclick="logout()">Logout</button>
+
+            <p id="status"></p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../assets/app.js"></script>
+
+</body>
+</html>

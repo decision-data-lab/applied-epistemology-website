@@ -1,0 +1,133 @@
+/* =========================
+   RESET + BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR NAVIGATION
+========================= */
+
+.sidebar {
+    width: 260px;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    color: #f1f5f9;
+}
+
+.sidebar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: #1e293b;
+    color: white;
+}
+
+/* =========================
+   MAIN AREA
+========================= */
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top bar */
+.topbar {
+    background: white;
+    padding: 18px 25px;
+    border-bottom: 1px solid #e2e8f0;
+    font-weight: 600;
+}
+
+/* Page content */
+.content {
+    padding: 25px;
+}
+
+/* =========================
+   TYPOGRAPHY HELPERS
+========================= */
+
+h1, h2, h3 {
+    color: #0f172a;
+}
+
+p {
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* =========================
+   BASIC UI COMPONENTS (future-proofing)
+========================= */
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #0f172a;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e293b;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .sidebar a {
+        display: inline-block;
+    }
+}

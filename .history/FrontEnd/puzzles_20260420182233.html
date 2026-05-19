@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzles - Applied Epistemology Lab</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+    <div class="layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>Epistemic Lab</h2>
+            <a href="index.html">Home</a>
+            <a href="iq.html">IQ Test</a>
+            <a href="personality.html">Personality</a>
+            <a href="life-inventory.html">Life Inventory</a>
+            <a href="puzzles.html">Puzzles</a>
+            <a href="login.html">Login</a>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main">
+            <div class="topbar">Puzzles - Applied Epistemology System</div>
+            <div class="content">
+
+                <h1>Puzzles</h1>
+
+                <!-- List of Puzzles -->
+                <div id="puzzleList">
+                    <h2>Select a Puzzle</h2>
+                    <ul>
+                        <li><button id="frenchPuzzleBtn">French Puzzle</button></li>
+                        <!-- Add more puzzles here later -->
+                    </ul>
+                </div>
+
+                <!-- Puzzle Content -->
+                <div id="puzzleContent" style="display: none;">
+                    <h3>French Puzzle</h3>
+                    <p>How many people in Paris are called Pierre?</p>
+
+                    <!-- Information pieces -->
+                    <div id="puzzleInfo">
+                        <button class="infoBtn" data-info="fact1">Pierre is a common name in France.</button>
+                        <button class="infoBtn" data-info="fact2">Paris has a population of approximately 2 million people.</button>
+                        <button class="infoBtn" data-info="fact3">The average number of people with the same name can be estimated.</button>
+                    </div>
+
+                    <!-- Answer input and explanation -->
+                    <div id="answerSection">
+                        <label for="userAnswer">Your Answer:</label>
+                        <input type="number" id="userAnswer" placeholder="Enter number here">
+
+                        <label for="explanation">Your Explanation:</label>
+                        <textarea id="explanation" placeholder="Explain your reasoning here..."></textarea>
+
+                        <button id="submitAnswerBtn">Submit Answer</button>
+                    </div>
+
+                    <!-- Display answer and explanation -->
+                    <div id="answerFeedback" style="display: none;">
+                        <h4>Feedback</h4>
+                        <p><strong>Your Answer:</strong> <span id="userAnswerResult"></span></p>
+                        <p><strong>Your Explanation:</strong> <span id="userExplanationResult"></span></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="../assets/puzzles.js"></script>
+</body>
+</html>

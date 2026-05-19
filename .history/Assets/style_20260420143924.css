@@ -1,0 +1,169 @@
+/* =========================
+   RESET + BASE
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+/* =========================
+   TOPBAR (FIXED LAYER)
+========================= */
+
+.topbar {
+    height: 60px;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    font-weight: 600;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* =========================
+   MAIN LAYOUT (BELOW TOPBAR)
+========================= */
+
+.layout {
+    display: flex;
+    min-height: calc(100vh - 60px);
+}
+
+/* =========================
+   SIDEBAR NAVIGATION
+========================= */
+
+.sidebar {
+    width: 260px;
+    background: #111827;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    color: #f1f5f9;
+}
+
+.sidebar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: #1f2937;
+    color: white;
+}
+
+/* =========================
+   MAIN CONTENT AREA
+========================= */
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Content wrapper */
+.content {
+    padding: 25px;
+}
+
+/* =========================
+   TYPOGRAPHY
+========================= */
+
+h1, h2, h3 {
+    color: #0f172a;
+}
+
+p {
+    line-height: 1.6;
+    margin-top: 10px;
+}
+
+/* =========================
+   BUTTONS (GLOBAL)
+========================= */
+
+button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #0f172a;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f2937;
+}
+
+/* =========================
+   DASHBOARD / CARDS
+========================= */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    display: block;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    transition: 0.2s ease;
+    font-weight: 600;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    border-color: #94a3b8;
+}
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .sidebar a {
+        display: inline-block;
+    }
+}
